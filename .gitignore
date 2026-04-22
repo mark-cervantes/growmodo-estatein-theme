@@ -1,0 +1,15 @@
+# AI/orchestration tooling — not part of deliverable
+.opencode/
+.playwright-mcp/
+
+# Sprint/task management artifacts
+vault/sprint/
+
+# Agent-specific threads
+vault/ai/threads/
+
+# Screenshot evidence (large binary files)
+vault/ai/screenshots/
+
+# Research archives
+vault/research/
